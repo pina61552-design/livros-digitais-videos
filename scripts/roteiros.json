@@ -1,36 +1,485 @@
 [
-  {
-    "id": "pacote-115",
-    "hashtags": "#livros #livrosdigitais #leitura #angola #ebooks #aprender",
-    "legenda": "115 livros digitais por apenas 1000 Kz. Escreve-me no WhatsApp e recebe já!",
-    "cenas": [
-      {"texto": "115 LIVROS\npor apenas 1000 Kz", "fala": "Cento e quinze livros digitais por apenas mil kwanzas."},
-      {"texto": "Romance\nAventura\nMistério", "fala": "Romance, aventura e mistério para ler no telemóvel."},
-      {"texto": "Finanças e\nDesenvolvimento\nPessoal", "fala": "E também finanças e desenvolvimento pessoal para mudares de vida."},
-      {"texto": "Menos de 10 Kz\npor livro!", "fala": "Menos de dez kwanzas por cada livro."},
-      {"texto": "Pede já no\nWHATSAPP", "fala": "Pede agora no nosso WhatsApp e recebe o pacote completo."}
-    ]
-  },
-  {
-    "id": "financas",
-    "hashtags": "#financas #dinheiro #livros #angola #desenvolvimentopessoal",
-    "legenda": "Aprende a gerir o teu dinheiro com os livros de finanças do pacote completo.",
-    "cenas": [
-      {"texto": "Queres aprender\na gerir dinheiro?", "fala": "Queres aprender a gerir o teu dinheiro?"},
-      {"texto": "Livros de finanças\nno teu telemóvel", "fala": "Temos livros de finanças para ler no teu telemóvel."},
-      {"texto": "115 livros\n1000 Kz", "fala": "São cento e quinze livros por apenas mil kwanzas."},
-      {"texto": "Escreve-nos no\nWHATSAPP", "fala": "Escreve-nos agora no WhatsApp."}
-    ]
-  },
-  {
-    "id": "romance-misterio",
-    "hashtags": "#romance #misterio #aventura #livrosdigitais #angola",
-    "legenda": "Romance, mistério e aventura. Tudo no pacote de 115 livros por 1000 Kz.",
-    "cenas": [
-      {"texto": "Gostas de\nromance e mistério?", "fala": "Gostas de romance e mistério?"},
-      {"texto": "Histórias que\nte prendem", "fala": "Temos histórias que te prendem até à última página."},
-      {"texto": "115 livros\npor 1000 Kz", "fala": "Tudo num pacote de cento e quinze livros por mil kwanzas."},
-      {"texto": "Pede no\nWHATSAPP", "fala": "Pede já no WhatsApp."}
-    ]
-  }
+ {
+  "id": "v01",
+  "hashtags": "#livros #lerlivros #romance #misterio #aventura",
+  "legenda": "115 LIVROS por 1000 Kz Romance, mistério, finanças e mais. Pacote com 115 livros por 1000 Kz.",
+  "cenas": [
+   {
+    "texto": "115 LIVROS\npor 1000 Kz",
+    "fala": "Cento e quinze livros digitais por mil kwanzas."
+   },
+   {
+    "texto": "Romance, mistério,\nfinanças e mais",
+    "fala": "Romance, mistério, finanças e muito mais no teu telemóvel."
+   },
+   {
+    "texto": "115 livros\npor 1000 Kz",
+    "fala": "São cento e quinze livros por apenas mil kwanzas."
+   },
+   {
+    "texto": "Envia mensagem\nà página",
+    "fala": "Envia-nos mensagem agora e recebe o pacote completo."
+   }
+  ]
+ },
+ {
+  "id": "v02",
+  "hashtags": "#financas #desenvolvimentopessoal #livrosdigitais #angola #crescer",
+  "legenda": "Quanto custa um livro? Aqui são menos de 10 Kz cada. Pacote com 115 livros por 1000 Kz.",
+  "cenas": [
+   {
+    "texto": "Quanto custa\num livro?",
+    "fala": "Quanto custa um livro hoje?"
+   },
+   {
+    "texto": "Aqui são menos de\n10 Kz cada",
+    "fala": "Aqui, cada livro sai por menos de dez kwanzas."
+   },
+   {
+    "texto": "115 livros\npor 1000 Kz",
+    "fala": "São cento e quinze livros por apenas mil kwanzas."
+   },
+   {
+    "texto": "Envia mensagem\nà página",
+    "fala": "Envia-nos mensagem agora e recebe o pacote completo."
+   }
+  ]
+ },
+ {
+  "id": "v03",
+  "hashtags": "#livrosdigitais #ebooks #leitura #angola #livros",
+  "legenda": "Sem estante, sem peso Lê no telemóvel onde quiseres. Pacote com 115 livros por 1000 Kz.",
+  "cenas": [
+   {
+    "texto": "Sem estante,\nsem peso",
+    "fala": "Uma biblioteca inteira sem ocupar espaço em casa."
+   },
+   {
+    "texto": "Lê no telemóvel\nonde quiseres",
+    "fala": "Lê no telemóvel, no autocarro ou em casa."
+   },
+   {
+    "texto": "115 livros\npor 1000 Kz",
+    "fala": "São cento e quinze livros por apenas mil kwanzas."
+   },
+   {
+    "texto": "Envia mensagem\nà página",
+    "fala": "Envia-nos mensagem agora e recebe o pacote completo."
+   }
+  ]
+ },
+ {
+  "id": "v04",
+  "hashtags": "#livros #lerlivros #romance #misterio #aventura",
+  "legenda": "Gostas de romance? Histórias de amor para suspirar. Pacote com 115 livros por 1000 Kz.",
+  "cenas": [
+   {
+    "texto": "Gostas de\nromance?",
+    "fala": "Gostas de romance?"
+   },
+   {
+    "texto": "Histórias de amor\npara suspirar",
+    "fala": "Temos histórias de amor para suspirar."
+   },
+   {
+    "texto": "115 livros\npor 1000 Kz",
+    "fala": "São cento e quinze livros por apenas mil kwanzas."
+   },
+   {
+    "texto": "Envia mensagem\nà página",
+    "fala": "Envia-nos mensagem agora e recebe o pacote completo."
+   }
+  ]
+ },
+ {
+  "id": "v05",
+  "hashtags": "#financas #desenvolvimentopessoal #livrosdigitais #angola #crescer",
+  "legenda": "Fã de mistério? Segredos até à última página. Pacote com 115 livros por 1000 Kz.",
+  "cenas": [
+   {
+    "texto": "Fã de\nmistério?",
+    "fala": "És fã de mistério?"
+   },
+   {
+    "texto": "Segredos até\nà última página",
+    "fala": "Segredos e reviravoltas até à última página."
+   },
+   {
+    "texto": "115 livros\npor 1000 Kz",
+    "fala": "São cento e quinze livros por apenas mil kwanzas."
+   },
+   {
+    "texto": "Envia mensagem\nà página",
+    "fala": "Envia-nos mensagem agora e recebe o pacote completo."
+   }
+  ]
+ },
+ {
+  "id": "v06",
+  "hashtags": "#livrosdigitais #ebooks #leitura #angola #livros",
+  "legenda": "Queres aventura? Viaja sem sair de casa. Pacote com 115 livros por 1000 Kz.",
+  "cenas": [
+   {
+    "texto": "Queres\naventura?",
+    "fala": "Queres aventura?"
+   },
+   {
+    "texto": "Viaja sem sair\nde casa",
+    "fala": "Viaja pelo mundo sem sair de casa."
+   },
+   {
+    "texto": "115 livros\npor 1000 Kz",
+    "fala": "São cento e quinze livros por apenas mil kwanzas."
+   },
+   {
+    "texto": "Envia mensagem\nà página",
+    "fala": "Envia-nos mensagem agora e recebe o pacote completo."
+   }
+  ]
+ },
+ {
+  "id": "v07",
+  "hashtags": "#livros #lerlivros #romance #misterio #aventura",
+  "legenda": "Aprende a gerir o teu dinheiro Livros de finanças para começar já. Pacote com 115 livros por 1000 Kz.",
+  "cenas": [
+   {
+    "texto": "Aprende a gerir\no teu dinheiro",
+    "fala": "Queres aprender a gerir o teu dinheiro?"
+   },
+   {
+    "texto": "Livros de finanças\npara começar já",
+    "fala": "Livros de finanças para começares hoje."
+   },
+   {
+    "texto": "115 livros\npor 1000 Kz",
+    "fala": "São cento e quinze livros por apenas mil kwanzas."
+   },
+   {
+    "texto": "Envia mensagem\nà página",
+    "fala": "Envia-nos mensagem agora e recebe o pacote completo."
+   }
+  ]
+ },
+ {
+  "id": "v08",
+  "hashtags": "#financas #desenvolvimentopessoal #livrosdigitais #angola #crescer",
+  "legenda": "Queres mudar de vida? Desenvolvimento pessoal para crescer. Pacote com 115 livros por 1000 Kz.",
+  "cenas": [
+   {
+    "texto": "Queres mudar\nde vida?",
+    "fala": "Queres mudar de vida?"
+   },
+   {
+    "texto": "Desenvolvimento\npessoal para crescer",
+    "fala": "Livros de desenvolvimento pessoal para cresceres."
+   },
+   {
+    "texto": "115 livros\npor 1000 Kz",
+    "fala": "São cento e quinze livros por apenas mil kwanzas."
+   },
+   {
+    "texto": "Envia mensagem\nà página",
+    "fala": "Envia-nos mensagem agora e recebe o pacote completo."
+   }
+  ]
+ },
+ {
+  "id": "v09",
+  "hashtags": "#livrosdigitais #ebooks #leitura #angola #livros",
+  "legenda": "És estudante? Lê mais, aprende mais. Pacote com 115 livros por 1000 Kz.",
+  "cenas": [
+   {
+    "texto": "És estudante?",
+    "fala": "És estudante?"
+   },
+   {
+    "texto": "Lê mais,\naprende mais",
+    "fala": "Quem lê mais, aprende mais."
+   },
+   {
+    "texto": "115 livros\npor 1000 Kz",
+    "fala": "São cento e quinze livros por apenas mil kwanzas."
+   },
+   {
+    "texto": "Envia mensagem\nà página",
+    "fala": "Envia-nos mensagem agora e recebe o pacote completo."
+   }
+  ]
+ },
+ {
+  "id": "v10",
+  "hashtags": "#livros #lerlivros #romance #misterio #aventura",
+  "legenda": "Só 5 minutos por dia Mudam a tua semana. Pacote com 115 livros por 1000 Kz.",
+  "cenas": [
+   {
+    "texto": "Só 5 minutos\npor dia",
+    "fala": "Só cinco minutos de leitura por dia."
+   },
+   {
+    "texto": "Mudam a tua\nsemana",
+    "fala": "Cinco minutos por dia mudam a tua semana."
+   },
+   {
+    "texto": "115 livros\npor 1000 Kz",
+    "fala": "São cento e quinze livros por apenas mil kwanzas."
+   },
+   {
+    "texto": "Envia mensagem\nà página",
+    "fala": "Envia-nos mensagem agora e recebe o pacote completo."
+   }
+  ]
+ },
+ {
+  "id": "v11",
+  "hashtags": "#financas #desenvolvimentopessoal #livrosdigitais #angola #crescer",
+  "legenda": "Prenda barata? Oferece uma biblioteca inteira. Pacote com 115 livros por 1000 Kz.",
+  "cenas": [
+   {
+    "texto": "Prenda\nbarata?",
+    "fala": "Procuras uma prenda barata?"
+   },
+   {
+    "texto": "Oferece uma\nbiblioteca inteira",
+    "fala": "Oferece uma biblioteca inteira a alguém especial."
+   },
+   {
+    "texto": "115 livros\npor 1000 Kz",
+    "fala": "São cento e quinze livros por apenas mil kwanzas."
+   },
+   {
+    "texto": "Envia mensagem\nà página",
+    "fala": "Envia-nos mensagem agora e recebe o pacote completo."
+   }
+  ]
+ },
+ {
+  "id": "v12",
+  "hashtags": "#livrosdigitais #ebooks #leitura #angola #livros",
+  "legenda": "Sem tempo para ler? Lê em pequenos momentos. Pacote com 115 livros por 1000 Kz.",
+  "cenas": [
+   {
+    "texto": "Sem tempo\npara ler?",
+    "fala": "Achas que não tens tempo para ler?"
+   },
+   {
+    "texto": "Lê em pequenos\nmomentos",
+    "fala": "Lê em pequenos momentos do teu dia."
+   },
+   {
+    "texto": "115 livros\npor 1000 Kz",
+    "fala": "São cento e quinze livros por apenas mil kwanzas."
+   },
+   {
+    "texto": "Envia mensagem\nà página",
+    "fala": "Envia-nos mensagem agora e recebe o pacote completo."
+   }
+  ]
+ },
+ {
+  "id": "v13",
+  "hashtags": "#livros #lerlivros #romance #misterio #aventura",
+  "legenda": "Redes sociais o dia todo? Troca uma hora por leitura. Pacote com 115 livros por 1000 Kz.",
+  "cenas": [
+   {
+    "texto": "Redes sociais\no dia todo?",
+    "fala": "Passas o dia nas redes sociais?"
+   },
+   {
+    "texto": "Troca uma hora\npor leitura",
+    "fala": "Troca uma hora de redes por uma hora de leitura."
+   },
+   {
+    "texto": "115 livros\npor 1000 Kz",
+    "fala": "São cento e quinze livros por apenas mil kwanzas."
+   },
+   {
+    "texto": "Envia mensagem\nà página",
+    "fala": "Envia-nos mensagem agora e recebe o pacote completo."
+   }
+  ]
+ },
+ {
+  "id": "v14",
+  "hashtags": "#financas #desenvolvimentopessoal #livrosdigitais #angola #crescer",
+  "legenda": "Quantos livros leste este ano? Ainda dá tempo de ler mais. Pacote com 115 livros por 1000 Kz.",
+  "cenas": [
+   {
+    "texto": "Quantos livros\nleste este ano?",
+    "fala": "Quantos livros leste este ano?"
+   },
+   {
+    "texto": "Ainda dá tempo\nde ler mais",
+    "fala": "Ainda vais a tempo de ler muito mais."
+   },
+   {
+    "texto": "115 livros\npor 1000 Kz",
+    "fala": "São cento e quinze livros por apenas mil kwanzas."
+   },
+   {
+    "texto": "Envia mensagem\nà página",
+    "fala": "Envia-nos mensagem agora e recebe o pacote completo."
+   }
+  ]
+ },
+ {
+  "id": "v15",
+  "hashtags": "#livrosdigitais #ebooks #leitura #angola #livros",
+  "legenda": "Meta para 2027: ler mais Começa já com 115 livros. Pacote com 115 livros por 1000 Kz.",
+  "cenas": [
+   {
+    "texto": "Meta para 2027:\nler mais",
+    "fala": "A tua meta para dois mil e vinte e sete é ler mais?"
+   },
+   {
+    "texto": "Começa já com\n115 livros",
+    "fala": "Começa já com cento e quinze livros."
+   },
+   {
+    "texto": "115 livros\npor 1000 Kz",
+    "fala": "São cento e quinze livros por apenas mil kwanzas."
+   },
+   {
+    "texto": "Envia mensagem\nà página",
+    "fala": "Envia-nos mensagem agora e recebe o pacote completo."
+   }
+  ]
+ },
+ {
+  "id": "v16",
+  "hashtags": "#livros #lerlivros #romance #misterio #aventura",
+  "legenda": "Férias e Natal à porta Aproveita para ler à vontade. Pacote com 115 livros por 1000 Kz.",
+  "cenas": [
+   {
+    "texto": "Férias e Natal\nà porta",
+    "fala": "As festas estão aí."
+   },
+   {
+    "texto": "Aproveita para\nler à vontade",
+    "fala": "Aproveita para ler à vontade."
+   },
+   {
+    "texto": "115 livros\npor 1000 Kz",
+    "fala": "São cento e quinze livros por apenas mil kwanzas."
+   },
+   {
+    "texto": "Envia mensagem\nà página",
+    "fala": "Envia-nos mensagem agora e recebe o pacote completo."
+   }
+  ]
+ },
+ {
+  "id": "v17",
+  "hashtags": "#financas #desenvolvimentopessoal #livrosdigitais #angola #crescer",
+  "legenda": "1 livro ou 115? Pacote completo por 1000 Kz. Pacote com 115 livros por 1000 Kz.",
+  "cenas": [
+   {
+    "texto": "1 livro\nou 115?",
+    "fala": "Comprar um livro ou cento e quinze?"
+   },
+   {
+    "texto": "Pacote completo\npor 1000 Kz",
+    "fala": "O pacote completo custa só mil kwanzas."
+   },
+   {
+    "texto": "115 livros\npor 1000 Kz",
+    "fala": "São cento e quinze livros por apenas mil kwanzas."
+   },
+   {
+    "texto": "Envia mensagem\nà página",
+    "fala": "Envia-nos mensagem agora e recebe o pacote completo."
+   }
+  ]
+ },
+ {
+  "id": "v18",
+  "hashtags": "#livrosdigitais #ebooks #leitura #angola #livros",
+  "legenda": "Como receber? Escreve-nos e combinamos tudo. Pacote com 115 livros por 1000 Kz.",
+  "cenas": [
+   {
+    "texto": "Como\nreceber?",
+    "fala": "Como recebes os livros?"
+   },
+   {
+    "texto": "Escreve-nos e\ncombinamos tudo",
+    "fala": "Escreve-nos e combinamos o pagamento e a entrega."
+   },
+   {
+    "texto": "115 livros\npor 1000 Kz",
+    "fala": "São cento e quinze livros por apenas mil kwanzas."
+   },
+   {
+    "texto": "Envia mensagem\nà página",
+    "fala": "Envia-nos mensagem agora e recebe o pacote completo."
+   }
+  ]
+ },
+ {
+  "id": "v19",
+  "hashtags": "#livros #lerlivros #romance #misterio #aventura",
+  "legenda": "Menos que um lanche Mas dura muito mais. Pacote com 115 livros por 1000 Kz.",
+  "cenas": [
+   {
+    "texto": "Menos que\num lanche",
+    "fala": "Custa menos que um lanche."
+   },
+   {
+    "texto": "Mas dura\nmuito mais",
+    "fala": "Mas dura muito mais tempo."
+   },
+   {
+    "texto": "115 livros\npor 1000 Kz",
+    "fala": "São cento e quinze livros por apenas mil kwanzas."
+   },
+   {
+    "texto": "Envia mensagem\nà página",
+    "fala": "Envia-nos mensagem agora e recebe o pacote completo."
+   }
+  ]
+ },
+ {
+  "id": "v20",
+  "hashtags": "#financas #desenvolvimentopessoal #livrosdigitais #angola #crescer",
+  "legenda": "Dúvidas sobre o pacote? Pergunta-nos sem compromisso. Pacote com 115 livros por 1000 Kz.",
+  "cenas": [
+   {
+    "texto": "Dúvidas\nsobre o pacote?",
+    "fala": "Tens dúvidas sobre o pacote?"
+   },
+   {
+    "texto": "Pergunta-nos\nsem compromisso",
+    "fala": "Pergunta-nos sem compromisso."
+   },
+   {
+    "texto": "115 livros\npor 1000 Kz",
+    "fala": "São cento e quinze livros por apenas mil kwanzas."
+   },
+   {
+    "texto": "Envia mensagem\nà página",
+    "fala": "Envia-nos mensagem agora e recebe o pacote completo."
+   }
+  ]
+ },
+ {
+  "id": "v21",
+  "hashtags": "#livrosdigitais #ebooks #leitura #angola #livros",
+  "legenda": "Lembrete da semana 115 livros no teu telemóvel. Pacote com 115 livros por 1000 Kz.",
+  "cenas": [
+   {
+    "texto": "Lembrete\nda semana",
+    "fala": "Lembrete da semana."
+   },
+   {
+    "texto": "115 livros\nno teu telemóvel",
+    "fala": "Cento e quinze livros no teu telemóvel por mil kwanzas."
+   },
+   {
+    "texto": "115 livros\npor 1000 Kz",
+    "fala": "São cento e quinze livros por apenas mil kwanzas."
+   },
+   {
+    "texto": "Envia mensagem\nà página",
+    "fala": "Envia-nos mensagem agora e recebe o pacote completo."
+   }
+  ]
+ }
 ]
