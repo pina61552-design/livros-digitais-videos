@@ -1,0 +1,36 @@
+[
+  {
+    "id": "pacote-115",
+    "hashtags": "#livros #livrosdigitais #leitura #angola #ebooks #aprender",
+    "legenda": "115 livros digitais por apenas 1000 Kz. Escreve-me no WhatsApp e recebe já!",
+    "cenas": [
+      {"texto": "115 LIVROS\npor apenas 1000 Kz", "fala": "Cento e quinze livros digitais por apenas mil kwanzas."},
+      {"texto": "Romance\nAventura\nMistério", "fala": "Romance, aventura e mistério para ler no telemóvel."},
+      {"texto": "Finanças e\nDesenvolvimento\nPessoal", "fala": "E também finanças e desenvolvimento pessoal para mudares de vida."},
+      {"texto": "Menos de 10 Kz\npor livro!", "fala": "Menos de dez kwanzas por cada livro."},
+      {"texto": "Pede já no\nWHATSAPP", "fala": "Pede agora no nosso WhatsApp e recebe o pacote completo."}
+    ]
+  },
+  {
+    "id": "financas",
+    "hashtags": "#financas #dinheiro #livros #angola #desenvolvimentopessoal",
+    "legenda": "Aprende a gerir o teu dinheiro com os livros de finanças do pacote completo.",
+    "cenas": [
+      {"texto": "Queres aprender\na gerir dinheiro?", "fala": "Queres aprender a gerir o teu dinheiro?"},
+      {"texto": "Livros de finanças\nno teu telemóvel", "fala": "Temos livros de finanças para ler no teu telemóvel."},
+      {"texto": "115 livros\n1000 Kz", "fala": "São cento e quinze livros por apenas mil kwanzas."},
+      {"texto": "Escreve-nos no\nWHATSAPP", "fala": "Escreve-nos agora no WhatsApp."}
+    ]
+  },
+  {
+    "id": "romance-misterio",
+    "hashtags": "#romance #misterio #aventura #livrosdigitais #angola",
+    "legenda": "Romance, mistério e aventura. Tudo no pacote de 115 livros por 1000 Kz.",
+    "cenas": [
+      {"texto": "Gostas de\nromance e mistério?", "fala": "Gostas de romance e mistério?"},
+      {"texto": "Histórias que\nte prendem", "fala": "Temos histórias que te prendem até à última página."},
+      {"texto": "115 livros\npor 1000 Kz", "fala": "Tudo num pacote de cento e quinze livros por mil kwanzas."},
+      {"texto": "Pede no\nWHATSAPP", "fala": "Pede já no WhatsApp."}
+    ]
+  }
+]
